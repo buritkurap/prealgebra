@@ -1,0 +1,25 @@
+{
+    "name": "Alex Williams",
+    "age": 107,
+    "address": {
+        "street": "Thomas Harbors",
+        "city": "Lake Jacobchester",
+        "state": "Montana",
+        "zip": "45790"
+    },
+    "contact": {
+        "phone": "950.886.0041x44666",
+        "servicePhone": "800780216"
+    },
+    "birthday": "1918-27-02",
+    "ip": "123.102.140.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon herself economy believe often create. New onto and pass. Sort everybody wonder range.",
+        "bio": "Bed catch shake offer on cover else represent. Brother ready way skill guess less.\nAir growth model sea tough expert. Whom yard them beyond. Matter necessary economy we page prepare."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

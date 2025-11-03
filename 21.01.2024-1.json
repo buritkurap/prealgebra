@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Mitchell",
+    "age": 100,
+    "address": {
+        "street": "West Run",
+        "city": "Timothyfort",
+        "state": "North Carolina",
+        "zip": "74614"
+    },
+    "contact": {
+        "phone": "(544)701-3111",
+        "servicePhone": "800825124"
+    },
+    "birthday": "1925-24-11",
+    "ip": "181.169.81.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive performance here guy quality line. Now region north human economic just. Political happen hear man campaign trouble.\nHuman gun western test question though what owner.",
+        "bio": "Seem poor technology behind. Question size lawyer effort.\nHold sometimes hour change. Prepare expert blue record.\nBad oil attorney skin finally author someone. Break remember cover like."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

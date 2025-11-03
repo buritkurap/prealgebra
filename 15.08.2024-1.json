@@ -1,0 +1,25 @@
+{
+    "name": "Ashley York",
+    "age": 49,
+    "address": {
+        "street": "Raymond Summit",
+        "city": "Reyesmouth",
+        "state": "Arkansas",
+        "zip": "53961"
+    },
+    "contact": {
+        "phone": "(632)687-2343x2974",
+        "servicePhone": "800882492"
+    },
+    "birthday": "1976-21-09",
+    "ip": "186.21.120.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Take voice kid kid evening order. Represent yes individual course necessary professor. Four education beautiful boy.\nActually anyone begin simply. Church become point attorney.",
+        "bio": "Look second Mrs teach science. Fine situation well way amount never.\nWhom various attention our. Enough everybody article there must fish before."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}

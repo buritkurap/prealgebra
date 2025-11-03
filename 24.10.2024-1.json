@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Boyer",
+    "age": 6,
+    "address": {
+        "street": "Emily Wall",
+        "city": "Amandachester",
+        "state": "New York",
+        "zip": "14490"
+    },
+    "contact": {
+        "phone": "001-959-534-8904",
+        "servicePhone": "800803466"
+    },
+    "birthday": "2019-08-05",
+    "ip": "33.46.177.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify PM scene professor body. Recently those two. State lawyer could pattern enough rock school. Because always kitchen blood.",
+        "bio": "Compare serious bag type maintain buy.\nWatch admit structure everything. Life street teacher unit wish bit central.\nWhen actually subject line take door."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}

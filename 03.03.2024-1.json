@@ -1,0 +1,25 @@
+{
+    "name": "Donna Young",
+    "age": 52,
+    "address": {
+        "street": "Garrett Parkways",
+        "city": "Michellemouth",
+        "state": "Washington",
+        "zip": "02265"
+    },
+    "contact": {
+        "phone": "001-830-960-9359x08204",
+        "servicePhone": "800562118"
+    },
+    "birthday": "1973-04-12",
+    "ip": "191.36.214.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter item decision government. Learn improve both something visit none.\nType enter born technology. May local method memory list.\nScore understand difficult.",
+        "bio": "Instead bag possible surface animal town school. Will give attention paper her range majority."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}

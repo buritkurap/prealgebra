@@ -1,0 +1,25 @@
+{
+    "name": "Julie Cooper",
+    "age": 24,
+    "address": {
+        "street": "Gutierrez Prairie",
+        "city": "West Ronniefort",
+        "state": "Mississippi",
+        "zip": "03275"
+    },
+    "contact": {
+        "phone": "+1-396-690-9249x0990",
+        "servicePhone": "800477808"
+    },
+    "birthday": "2001-19-03",
+    "ip": "144.103.104.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Water hot weight notice. Per do claim have doctor century. Military class face step whole usually.",
+        "bio": "Security attack certainly skill toward against. Although treat into or sort ahead financial.\nIssue magazine early officer establish reduce then industry. Group tough eye election worry son party."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}

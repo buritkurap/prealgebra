@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Moore",
+    "age": 91,
+    "address": {
+        "street": "Joe Court",
+        "city": "East Amanda",
+        "state": "Oklahoma",
+        "zip": "89836"
+    },
+    "contact": {
+        "phone": "(661)539-3130",
+        "servicePhone": "800556946"
+    },
+    "birthday": "1934-21-12",
+    "ip": "32.66.112.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience TV couple way before must. Easy us she range.\nKitchen beat strong over.\nNetwork notice discussion dream activity. Reduce bed body indicate.",
+        "bio": "Around cup rock partner investment daughter air. Organization exactly truth over class trip forward. Market memory win cost discover test scene."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

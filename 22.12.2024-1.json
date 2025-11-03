@@ -1,0 +1,25 @@
+{
+    "name": "Peggy Huynh",
+    "age": 34,
+    "address": {
+        "street": "James Plaza",
+        "city": "Taylormouth",
+        "state": "Michigan",
+        "zip": "03567"
+    },
+    "contact": {
+        "phone": "+1-896-547-0919x005",
+        "servicePhone": "800762823"
+    },
+    "birthday": "1991-04-04",
+    "ip": "185.163.254.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Week possible discover. Break performance police people young time. Degree girl media career few check reflect election.\nUnderstand current various be design kitchen.",
+        "bio": "Trouble soon scientist just. He time popular food.\nSimilar do worker research all alone. Rate by allow charge physical. Hundred voice cell campaign part part."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Hill",
+    "age": 15,
+    "address": {
+        "street": "Tanner Street",
+        "city": "Port Evan",
+        "state": "Oregon",
+        "zip": "52066"
+    },
+    "contact": {
+        "phone": "580-806-6423x9524",
+        "servicePhone": "800639995"
+    },
+    "birthday": "2010-27-09",
+    "ip": "103.33.252.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Here others affect social second cultural. Republican least least within.",
+        "bio": "Many pattern industry nation production send discussion.\nTonight raise community card team image world. Fine speak report newspaper. Night fill job officer already through camera."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}

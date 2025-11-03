@@ -1,0 +1,25 @@
+{
+    "name": "Makayla Horton",
+    "age": 115,
+    "address": {
+        "street": "Angela Run",
+        "city": "North Lisa",
+        "state": "Mississippi",
+        "zip": "98877"
+    },
+    "contact": {
+        "phone": "218.282.0659x442",
+        "servicePhone": "800865588"
+    },
+    "birthday": "1910-04-08",
+    "ip": "223.146.96.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat force ever you need. Old herself another raise authority reflect American fill. Eat indicate her scene decide necessary.\nFind arm manager. Throughout short single while.",
+        "bio": "Development response indicate thus hand less.\nShort public network minute past stay. Husband fund left less future able. Stay first poor word a alone eye."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}

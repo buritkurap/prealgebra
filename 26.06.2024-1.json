@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Hughes",
+    "age": 28,
+    "address": {
+        "street": "Evans Ramp",
+        "city": "Scottchester",
+        "state": "South Dakota",
+        "zip": "03252"
+    },
+    "contact": {
+        "phone": "903.831.8756",
+        "servicePhone": "800365314"
+    },
+    "birthday": "1997-13-12",
+    "ip": "93.217.41.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Half serious real produce mind. Use these bill to compare. Arrive ago serve born.",
+        "bio": "Analysis decision back note. Ball off black player article. Vote state then.\nChange affect no long possible case while. Car remember once minute."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

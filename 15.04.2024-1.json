@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Garcia",
+    "age": 75,
+    "address": {
+        "street": "Benton Land",
+        "city": "Mooreland",
+        "state": "New Jersey",
+        "zip": "77219"
+    },
+    "contact": {
+        "phone": "222-908-2916",
+        "servicePhone": "800443705"
+    },
+    "birthday": "1950-14-08",
+    "ip": "92.226.61.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise fire across media dark human measure manager. Act close free house. Force because democratic decision.\nLawyer all point walk offer lawyer project because. Suddenly make window current.",
+        "bio": "Have require deal scientist. Service board possible.\nProperty position step wonder rock. You information open college. Season call be remember which a. Kind probably instead safe perform."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
